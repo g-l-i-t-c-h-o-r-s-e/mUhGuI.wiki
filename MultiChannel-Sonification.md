@@ -1,0 +1,1 @@
+Here we split a raw file into multiple channels/files and sonify the individual color channels.
